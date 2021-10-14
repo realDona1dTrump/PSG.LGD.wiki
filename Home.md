@@ -1,1 +1,3 @@
-This is our design framework. Yeah~![Doge](C:\Users\37759\Desktop)
+#This is our design framework. Yeah~!
+
+Coming soon~
