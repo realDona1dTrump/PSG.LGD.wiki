@@ -11,9 +11,9 @@ Our design opportunity is to develop a platform that supports multidisciplinary 
 
 According to the literature review, Kanban is the best tool for managing project progress for small teams. In order to verify whether this result is also applicable to our target group, we put a questionnaire on the cognition and attitude of Kanban in 4 WeChat groups of IT students. By October 17, 2021, 22 questionnaires have been collected, with a recovery rate of 41%. As shown in the figure below, more than half of the participants are familiar with Kanban or kanban-like tools, and the vast majority said they are willing to try Kanban for teamwork. Therefore, Kanban or similar forms of tools are incorporated into our design solutions.
 
-https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/1.png
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/1.png)
 
-https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/2.png
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/2.png)
 
 After confirming our design concept, we further investigated the needs of users. First of all, in the previous survey, we have determined that the target user is the student who needs teamwork to complete the learning goal in the course. Therefore, we invited seven international students (including different nationalities and educational backgrounds) with experience of cooperating with course groups to conduct semi-open interviews. We try to obtain user needs from their feedback to determine the main functions of our products further.
  
