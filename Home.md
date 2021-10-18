@@ -1,12 +1,12 @@
-##Domain/Problem Space
+## Domain/Problem Space
 
 The problem space of this design is to help team members with diverse academic backgrounds and multiple professional skills to complete daily work or development projects in a remote and efficient way. Cross-department and cross-domain cooperation is a common phenomenon in current society. However, accompanying problems occur such as differences between the communication and understanding of teamwork, project tasks start at multiple time points, and other colleagues join the project in different periods, etc. The factors mentioned above will improve the difficulty of project management, reducing the working efficiency of the team and leading to the stagnation of the project and even failure. In addition, due to practical factors such as lockdown policies and quarantine measures during COVID-19, many groups are physically separated from each other to discuss or work together, which is also a mobile and social issue.
 The purpose of the exploration of the problem domain is to help undergraduate teams with IT disciplines to achieve remote teamwork and complete course projects. By referring to the research results and technical implementation of the IT industry, feasible solutions are proposed combined with the needs and pain points of target users.
 
-##Design Opportunity
+## Design Opportunity
 
 Our design opportunity is to develop a platform that supports multidisciplinary collaboration. This platform can effectively manage various types of assets including codes, 3d models, texts, pictures, etc., and allows team members to macro-monitor the progress of each part of the task and conduct remote collaboration in the same file with a cloud drive and web-based editor. Users can also communicate and share files via our platform thereby improving the work efficiency of team projects.
 
-##User Research
+## User Research
 
 According to the literature review, Kanban is the best tool for managing project progress for small teams. In order to verify whether this result is also applicable to our target group, we put a questionnaire on the cognition and attitude of Kanban in 4 WeChat groups of IT students. By October 17, 2021, 22 questionnaires have been collected, with a recovery rate of 41%. As shown in the figure below, more than half of the participants are familiar with Kanban or kanban-like tools, and the vast majority said they are willing to try Kanban for teamwork. Therefore, Kanban or similar forms of tools are incorporated into our design solutions.
