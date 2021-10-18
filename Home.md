@@ -15,6 +15,8 @@ According to the literature review, Kanban is the best tool for managing project
 ![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/2.png)
 
 After confirming our design concept, we further investigated the needs of users. First of all, in the previous survey, we have determined that the target user is the student who needs teamwork to complete the learning goal in the course. Therefore, we invited seven international students (including different nationalities and educational backgrounds) with experience of cooperating with course groups to conduct semi-open interviews. We try to obtain user needs from their feedback to determine the main functions of our products further.
+
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/3.jpg)
  
 After summarizing, we classified user needs into the following categories (the numbers in parentheses indicate the frequency of user needs in interviews):
  
