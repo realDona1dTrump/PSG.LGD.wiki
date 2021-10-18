@@ -7,6 +7,8 @@ The purpose of the exploration of the problem domain is to help undergraduate te
 
 Our design opportunity is to develop a platform that supports multidisciplinary collaboration. This platform can effectively manage various types of assets including codes, 3d models, texts, pictures, etc., and allows team members to macro-monitor the progress of each part of the task and conduct remote collaboration in the same file with a cloud drive and web-based editor. Users can also communicate and share files via our platform thereby improving the work efficiency of team projects.
 
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E7%AB%9E%E5%93%81.jpg)
+
 ## User Research
 
 According to the literature review, Kanban is the best tool for managing project progress for small teams. In order to verify whether this result is also applicable to our target group, we put a questionnaire on the cognition and attitude of Kanban in 4 WeChat groups of IT students. By October 17, 2021, 22 questionnaires have been collected, with a recovery rate of 41%. As shown in the figure below, more than half of the participants are familiar with Kanban or kanban-like tools, and the vast majority said they are willing to try Kanban for teamwork. Therefore, Kanban or similar forms of tools are incorporated into our design solutions.
