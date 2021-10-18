@@ -58,3 +58,20 @@ We believe that each task has a different focus. Users may want to see more info
  
 We have given reasonable reasons for each user requirement that we do not adopt. Due to space reasons, I will not elaborate here in order. Take the need for 'document classification' as an example. After discussion, we believe that users would like to do document classification by themselves. They can create folders on the Drive interface to classify all files or create more subsets. And we believe that if files are associated with Tasks, there will be no situation where users cannot find the corresponding file. So we will not adopt it.
 
+## Evaluation & Iteration
+For evaluating the prototype, we used Think Aloud and Design Walkthrough and invited 9 participants to test our prototype. For the Design Walkthrough, we prepared several tasks for them, the tasks begin with the homepage. These tasks are:
+1. From homepage to Kanban page.
+2. Invite team members.
+3. Split Kanban board and Drive.
+4. Upload the files to Drive.
+5. Check the calendar.
+ 
+While our participants were doing the tasks, to get more insights, we combined with Think Aloud to encourage them to speak aloud their feelings and opinions about the prototype design.
+ 
+We then got some feedback from our participants. First, most of them expressed that when they do the team projects, they always use 3-4 platforms for different purposes, such as WeChat or Messenger for communication purposes, Google Drive for sharing the materials or writing the report, Visual Studio code or Github for coding or code sharing, which would be not convenient for cooperating as a team. Thus, they appreciated such a single platform that could compile all these basic functions for doing the team project. Also, when they checked the Kanban board with the performance or progress of each team member and team project, participants expressed that this is quite useful since they could get the progress in a visualizing way. For the Drive page, participants considered this to be highly useful since they do not need to send the file or code to others and then wait for others to send their back since the file uploaded would be synchronized.
+ 
+As for the Gantt Chart, participants did not regard this as a straightforward function, thus, we would dispose of this function for our design.
+ 
+Overall, we consider our design success to a large extent, since our target users are university students, especially those who are studying Designing. The design is corresponding to the findings of the interview and empathizes with our participants, which is ‘one platform for all demand.
+
+
