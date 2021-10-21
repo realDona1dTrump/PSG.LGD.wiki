@@ -59,6 +59,28 @@ As for the Gantt Chart, participants did not regard this as a straightforward fu
  
 Overall, we consider our design success to a large extent, since our target users are university students, especially those who are studying Designing. The design is corresponding to the findings of the interview and empathizes with our participants, which is ‘one platform for all demand.
 
+
+
+## Worklist
+
+Hanwen:
+Hanwen set up the direction of the group project via desk research. Conducted several user interviews, created the original wireframe. Hanwen also made a contribution to the Figma prototype and the concept proposal. As the group leader, Hanwen also scheduled and organized the activities for team PSG.LGD. Besides, Hanwen was the host in both Stand-Ups and made the promotional video for TeamUP.
+
+Bingxuan:
+Bingxuan took a lot of effort in the Hi-Fi prototype making, he contributed the “Domain Research” section in the concept proposal and the “Problem Space” and “Design Opportunity” section in the Wiki Page. Bingxuan also contributed to the Poster and conducted user research.
+
+Yongbo:
+Yongbo is one of the main code contributors to our Proof of Concept Prototype. Before starting coding for TeamUp, Yongbo studied our technical needs. And designed the goal and flow for the Proof of Concept Prototype and realized many crucial functions including getting users local time in their OS via JavaScript.
+
+Xiao Liu:
+In the phase of desk research, Xiao studied a huge amount of pre-existing products and extracted functions we might need. Xiao designed the questionnaire for our interview and the methodology of the upcoming user research and the evaluation method. Xiao analyzed the qualitative data for our team, and also contributed to the concept proposal, poster, and the “User Research” “Evaluation” “Iteration” section on the Wiki page.
+
+Rui Gao:
+Rui made a contribution to the Med-Fi and Hi-Fi prototype design and conducted several user interviews. Rui also analyzed the quantitative data and qualitative data with Xiao and joined the poster making. In the report, the “Evaluation” and “Instruction” section is made by Rui.
+
+Yamin:
+Yamin is another code contributor for the Proof of Concept Prototype. Followed by the instruction from the design team and the Hi-Fi prototype on Figma, Yamin set up the frame of TeamUp with Html and CSS, including frames like Kanban, Calendar, Chat, and functions like the split-screen. Yamin also designed the flow of Proof of Concept Prototype with Yongbo, making it more streamlined and straightforward.
+
 ## Poster & Promotional Video
 
 ![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E6%B7%BB%E5%8A%A0%E6%A0%87%E9%A2%98.png)
