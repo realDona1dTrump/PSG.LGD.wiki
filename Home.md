@@ -59,8 +59,8 @@ As for the Gantt Chart, participants did not regard this as a straightforward fu
  
 Overall, we consider our design success to a large extent, since our target users are university students, especially those who are studying Designing. The design is corresponding to the findings of the interview and empathizes with our participants, which is ‘one platform for all demand.
 
-## Poster
+## Poster & Promotional Video
 
 ![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E6%B7%BB%E5%8A%A0%E6%A0%87%E9%A2%98.png)
 
-
+Youtube: https://youtu.be/TmvrwKlb3us
