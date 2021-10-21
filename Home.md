@@ -107,6 +107,7 @@ We invited 9 participants and designed 5 tasks.
 We firstly described our design concept and the problem we wanted to solve to the participants. Then the participants were asked to complete the tasks independently and put forward their opinions and suggestions during the process. We observed the participants but did not interfere in any of their actions. 
 After the completion of the test, we sorted out the qualitative and quantitative data from the research and held a group meeting for the evaluation process. After discussion, we sorted out the following contents:
 1. Most users felt confused when they launch into our web page for the first time
+
 2. The Spilt Screen button and the View Switcher button were very similar and misleading, and participants were not sure about which one to interact with.
 3. An error alert would pop up after clicking the button to upload the file to the Drive page.
 4. It was not clear what flowcharts were for, and they seemed to be very complicated.
@@ -114,20 +115,21 @@ After the completion of the test, we sorted out the qualitative and quantitative
 Based on these results, we made the following iterations:
 1. A tutorial was added
 When users enter the site for the first time, there will be a short tutorial to familiarize them with the features of the site.
-
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/evaluation1.png)
 
 2. View Switcher button removed
 We removed some features (will be explained later) that made the View Switcher button no longer functional. Also, we removed this button to avoid confusion with the spilled screen key.
-
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/evaluation2.png)
 
 3. Changed the pop-up display error after clicking the upload file button on the Drive interface.
-                  
+ ![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/evaluation3.png)               
 4. Deleted the flow chart
 We tried to show users their tasks in a different way, with users switching back and forth between three different tasks (click the View Switcher button): Kanban, flow chart, and Gantt chart. We originally wanted our site to be more personal, so users could choose how they wanted to display it. However, in this evaluation, participants all reported that the flow chart looked very complicated and not as clear as the Kanban interface, and they most likely would not use the flow chart. So we decided to remove the flowchart.
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/evaluation4.png)
 
 5. Gantt charts were deleted
 The problem with Gantt diagrams was not as clear as Kanban. And participants said that calendars and Gantt charts were similar and did not need to exist at the same time. We took into account the calendar function we designed, with more customizable space, that was, users could add some personal work plans to the calendar. The Gantt chart was just a way of showing information about tasks. So we decided to cancel the Gantt chart retention calendar feature.
-
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/evaluation5.png)
 
 ## Worklist
 
