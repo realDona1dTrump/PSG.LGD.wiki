@@ -81,6 +81,21 @@ Rui made a contribution to the Med-Fi and Hi-Fi prototype design and conducted s
 Yamin:
 Yamin is another code contributor for the Proof of Concept Prototype. Followed by the instruction from the design team and the Hi-Fi prototype on Figma, Yamin set up the frame of TeamUp with Html and CSS, including frames like Kanban, Calendar, Chat, and functions like the split-screen. Yamin also designed the flow of Proof of Concept Prototype with Yongbo, making it more streamlined and straightforward.
 
+## Statement of Novelty
+During the final demonstration, we received a lot of feedback illustrating that they couldn't see any difference between our design and the existing product. Therefore, we have compiled the unique points of the design concept below.
+
+1. Design for students
+According to our findings (see the User Research and Evaluation section for details), kanban is the most suitable presentation for small-scale teams. In addition, through the analysis of competitive products, we find that the main audiences of most online collaboration platforms in the market are business teams such as enterprises. There are differences in needs and preferences with our target users -- students, so we streamline many functions and redesigned some functions to ensure that our products are more suitable for student teams working on course projects.
+
+2. Split-screen design
+Based on the user survey, the current situation of the student team is to use many collaborative platforms for course projects. They complain that on multiple platforms to switch back and forth will cause plenty of unnecessary trouble. Communication also can appear deviation. So we integrate many functions and strengthen the function of the split screen in order to solve this problem. This function is the existing product.
+
+3. The time zone and language feature
+Many target users express a desire to change the language used by the collaboration platform because it is more efficient to work in a native language. So we add a link between the location feature and the default language, meaning that our product would change the language based on the location. In addition, the time zone of teammates is displayed to avoid disturbing each other at inappropriate times.
+
+4. Associate Drive with Tasks
+Each task in the Kanban interface displays the file associated with it. As a result, team members can view the files for each task directly in the Kanban interface, increasing productivity. We solved the problem mentioned by the interviewee that due to too many project files, each member could not find the files properly if they did not do a good job in document classification.
+
 ## Poster & Promotional Video
 
 ![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E6%B7%BB%E5%8A%A0%E6%A0%87%E9%A2%98.png)
