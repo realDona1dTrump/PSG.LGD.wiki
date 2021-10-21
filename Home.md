@@ -25,16 +25,27 @@ After confirming our design concept, we further investigated the needs of users.
 After summarizing, we classified user needs into the following categories (the numbers in parentheses indicate the frequency of user needs in interviews):
  
 File Sharing & Cloud Storage (4)
+
 Real-time reminder (3)
+
 Gantt chart (3)
+
 Location & language change (3)
+
 Whiteboard function (2)
+
 Co-editing function (2)
+
 Calendar tool
+
 File and tasks association
+
 Voting function
+
 Document classification
+
 Social function
+
 Custom function
  
 Through discussion, we decided to adopt the following user requirements:
