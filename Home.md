@@ -2,7 +2,7 @@
 
 ## Domain/Problem Space
 
-The problem space of this design is to help team members with diverse academic backgrounds and multiple professional skills to complete daily work or development projects in a remote and efficient way. Cross-department and cross-domain cooperation is a common phenomenon in current society. However, accompanying problems occur such as differences between the communication and understanding of teamwork, project tasks start at multiple time points, and other colleagues joining the project in different periods, etc. The factors mentioned above will improve the difficulty of project management, reducing the working efficiency of the team and leading to the stagnation of the project and even failure. In addition, due to practical factors such as lockdown policies and quarantine measures during COVID-19, many groups are physically separated from each other to discuss or work together, which is also a mobile and social issue.
+The problem space of this design is to help team members with diverse academic backgrounds and multiple professional skills to complete daily work or development projects in a remote and efficient way. Cross-department and cross-domain cooperation is a common phenomenon in current society. However, accompanying problems occur such as differences between the communication and understanding of teamwork, project tasks starting at multiple time points, and other colleagues joining the project in different periods, etc. The factors mentioned above will improve the difficulty of project management, reducing the working efficiency of the team and leading to the stagnation of the project and even failure. In addition, due to practical factors such as lockdown policies and quarantine measures during COVID-19, many groups are physically separated from each other to discuss or work together, which is also a mobile and social issue.
 The purpose of the exploration of the problem domain is to help undergraduate teams with IT disciplines to achieve remote teamwork and complete course projects. By referring to the research results and technical implementation of the IT industry, feasible solutions are proposed combined with the needs and pain points of target users.
 
 ## Design Opportunity
@@ -53,6 +53,17 @@ Through discussion, we decided to adopt the following user requirements:
 ![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/4.jpg)
 
 We have given reasonable reasons for each user requirement that we do not adopt. Due to space reasons, I will not elaborate here in order. Take the need for 'document classification' as an example. After discussion, we believe that users would like to do document classification by themselves. They can create folders on the Drive interface to classify all files or create more subsets. And we believe that if files are associated with Tasks, there will be no situation where users cannot find the corresponding file. So we will not adopt it.
+
+## Interactive Instruction
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20211022010030.png)
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_202110220100301.png)
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_202110220100302.png)
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_202110220100303.png)
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_202110220100304.png)
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_202110220100305.png)
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_202110220100306.png)
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_202110220100307.png)
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_202110220100308.png)
 
 ## Evaluation & Iteration
 For evaluating the prototype, we used Think Aloud and Design Walkthrough and invited 9 participants to test our prototype. For the Design Walkthrough, we prepared several tasks for them, the tasks begin with the homepage. These tasks are:
