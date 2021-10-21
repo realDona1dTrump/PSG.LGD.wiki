@@ -5,6 +5,8 @@
 ![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E6%B7%BB%E5%8A%A0%E6%A0%87%E9%A2%98.png)
 
 Youtube: https://youtu.be/TmvrwKlb3us
+Figma；https://www.figma.com/file/FZD6PdI99MoQNfOJ8uXydH/DECO3500-MedFi-Prototype-(Copy)?node-id=0%3A1
+Miro: https://miro.com/app/board/o9J_lz9jLgs=/?invite_link_id=921271592583
 
 ## Core Concept
 During the final demonstration, we received a lot of feedback illustrating that they couldn't see any difference between our design and the existing product. Therefore, we have compiled the unique points of the design concept below.
