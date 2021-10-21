@@ -30,7 +30,7 @@ Many target users express a desire to change the language used by the collaborat
 Each task in the Kanban interface displays the file associated with it. As a result, team members can view the files for each task directly in the Kanban interface, increasing productivity. We solved the problem mentioned by the interviewee that due to too many project files, each member could not find the files properly if they did not do a good job in document classification.
 
 ## Social & Mobile Aspect
-Social: The Chat and Share functions could reflect social attributes to a large extent. Also, since our APP is a cooperation platform, it would enhance communication among the team members
+Social: The Chat and Share functions could reflect social attributes to a large extent. Also, since our APP is a cooperation platform, it would enhance communication among the team members.
 
 Mobile: The users could check each other time, even when they are in different time zones.
 
