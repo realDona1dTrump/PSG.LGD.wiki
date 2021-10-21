@@ -29,6 +29,11 @@ Many target users express a desire to change the language used by the collaborat
 
 Each task in the Kanban interface displays the file associated with it. As a result, team members can view the files for each task directly in the Kanban interface, increasing productivity. We solved the problem mentioned by the interviewee that due to too many project files, each member could not find the files properly if they did not do a good job in document classification.
 
+## Social & Mobile Aspect
+Social: The Chat and Share functions could reflect social attributes to a large extent. Also, since our APP is a cooperation platform, it would enhance communication among the team members
+
+Mobile: The users could check each other time, even when they are in different time zones.
+
 ## Domain/Problem Space
 
 The problem space of this design is to help team members with diverse academic backgrounds and multiple professional skills to complete daily work or development projects in a remote and efficient way. Cross-department and cross-domain cooperation is a common phenomenon in current society. However, accompanying problems occur such as differences between the communication and understanding of teamwork, project tasks starting at multiple time points, and other colleagues joining the project in different periods, etc. The factors mentioned above will improve the difficulty of project management, reducing the working efficiency of the team and leading to the stagnation of the project and even failure. In addition, due to practical factors such as lockdown policies and quarantine measures during COVID-19, many groups are physically separated from each other to discuss or work together, which is also a mobile and social issue.
