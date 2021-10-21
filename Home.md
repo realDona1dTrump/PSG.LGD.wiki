@@ -1,3 +1,5 @@
+![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/LOGO.jpg)
+
 ## Domain/Problem Space
 
 The problem space of this design is to help team members with diverse academic backgrounds and multiple professional skills to complete daily work or development projects in a remote and efficient way. Cross-department and cross-domain cooperation is a common phenomenon in current society. However, accompanying problems occur such as differences between the communication and understanding of teamwork, project tasks start at multiple time points, and other colleagues joining the project in different periods, etc. The factors mentioned above will improve the difficulty of project management, reducing the working efficiency of the team and leading to the stagnation of the project and even failure. In addition, due to practical factors such as lockdown policies and quarantine measures during COVID-19, many groups are physically separated from each other to discuss or work together, which is also a mobile and social issue.
