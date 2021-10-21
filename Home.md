@@ -111,8 +111,10 @@ After the completion of the test, we sorted out the qualitative and quantitative
 2. The Spilt Screen button and the View Switcher button were very similar and misleading, and participants were not sure about which one to interact with.
 3. An error alert would pop up after clicking the button to upload the file to the Drive page.
 4. It was not clear what flowcharts were for, and they seemed to be very complicated.
-5. Gantt charts were believed to be similar to the calendar. We were suggested to remove one.
+5. Gantt charts were believed to be similar to the calendar. We were suggested to remove one. 
+
 Based on these results, we made the following iterations:
+
 1. A tutorial was added
 When users enter the site for the first time, there will be a short tutorial to familiarize them with the features of the site.
 ![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/evaluation1.png)
