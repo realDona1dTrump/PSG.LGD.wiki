@@ -34,7 +34,7 @@ Each task in the Kanban interface displays the file associated with it. As a res
 ## Social & Mobile Aspect
 Social: The Chat and Share functions could reflect social attributes to a large extent. Also, since our APP is a cooperation platform, it would enhance communication among the team members.
 
-Mobile:  The users could check each other time, even when they are in different time zones.  The uploading file function is also a mobile contribution, since they could upload files and check anytime.
+Mobile: The users could check each others' time, even when they are in different time zones.  The interaction between Kanban and Drive is also another mobile attribute, since whoever change or upload the file, others could see from new event or Kanban.
 
 ## Domain/Problem Space
 
