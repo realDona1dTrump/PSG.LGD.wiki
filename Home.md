@@ -142,22 +142,22 @@ The problem with Gantt diagrams was not as clear as Kanban. And participants sai
 
 ## Worklist
 
-**Hanwen Guo**:
+**Hanwen Guo(44605865)**:
 Hanwen set up the direction of the group project via desk research. Conducted several user interviews, created the original wireframe. Hanwen also made a contribution to the Figma prototype and the concept proposal. As the group leader, Hanwen also scheduled and organized the activities for team PSG.LGD. Besides, Hanwen was the host in both Stand-Ups and made the promotional video for TeamUP.
 
-**Bingxuan Li**:
+**Bingxuan Li(46336190)**:
 Bingxuan took a lot of effort in the Hi-Fi prototype making, he contributed the “Domain Research” section in the concept proposal and the “Problem Space” and “Design Opportunity” section in the Wiki Page. Bingxuan also contributed to the Poster and conducted user research.
 
-**Yongbo Zhang**:
+**Yongbo Zhang(45781391)**:
 Yongbo is one of the main code contributors to our Proof of Concept Prototype. Before starting coding for TeamUp, Yongbo studied our technical needs. And designed the goal and flow for the Proof of Concept Prototype and realized many crucial functions including getting users local time in their OS via JavaScript.
 
-**Xiao Liu**:
+**Xiao Liu(44932691)**:
 In the phase of desk research, Xiao studied a huge amount of pre-existing products and extracted functions we might need. Xiao designed the questionnaire for our interview and the methodology of the upcoming user research and the evaluation method. Xiao analyzed the qualitative data for our team, and also contributed to the concept proposal, poster, and the “User Research” “Evaluation” “Iteration” section on the Wiki page.
 
-**Rui Gao**:
+**Rui Gao(44486233)**:
 Rui made a contribution to the Med-Fi and Hi-Fi prototype design and conducted several user interviews. Rui also analyzed the quantitative data and qualitative data with Xiao and joined the poster making. In the report, the “Evaluation” and “Instruction” section is made by Rui.
 
-**Yamin Zhang**:
+**Yamin Zhang(46853790)**:
 Yamin is another code contributor for the Proof of Concept Prototype. Followed by the instruction from the design team and the Hi-Fi prototype on Figma, Yamin set up the frame of TeamUp with Html and CSS, including frames like Kanban, Calendar, Chat, and functions like the split-screen. Yamin also designed the flow of Proof of Concept Prototype with Yongbo, making it more streamlined and straightforward.
 
 ## Reference
