@@ -6,7 +6,7 @@
 
 [![Video1](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/7.png)](https://www.youtube.com/watch?v=TmvrwKlb3us)
 
-[![Video2](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/6.png)](https://youtu.be/za-j2JKxGO0)
+[![Video2](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/8.png)](https://youtu.be/za-j2JKxGO0)
 
 
 
