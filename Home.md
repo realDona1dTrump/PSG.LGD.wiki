@@ -1,8 +1,10 @@
 ![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/LOGO.jpg)
 
-## Poster & Promotional Video
+## Poster
 
 ![](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/%E6%B7%BB%E5%8A%A0%E6%A0%87%E9%A2%98.png)
+
+## Promotional Video
 
 [![Video1](https://github.com/realDona1dTrump/PSG.LGD/blob/main/Wiki_images/7.png)](https://www.youtube.com/watch?v=TmvrwKlb3us)
 
